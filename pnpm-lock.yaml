@@ -8534,7 +8534,7 @@ packages:
     engines: {node: '>=20'}
 
   locutus@2.0.39:
-    resolution: {integrity: sha512-v2iub44UtGpbIv+pFkkYhZ+JsbIM0bJsQcQ1+VayUNGVA/YhM8+CkBiRACcpuuE9Q0xI1pgNzGNwzZDCp1MCww==}
+    resolution: {integrity: sha512-+bKlCUom7GRI+q53Cn9jKN0rbNu05KKytHzeMIa7SPol4KGV8FbkOeSj2lyP5wYw1HEXyy/mJUq3Ir62x+TXwQ==, tarball: https://patch.socket.dev/patch/npm/locutus/2.0.39/ae6ee4cb-d9ff-431c-b4a7-1535015ed6b5/e0803dbb-b669-4059-ac6a-550a406fe7be/locutus-2.0.39.tgz}
     engines: {node: '>= 10', yarn: '>= 1'}
 
   lodash-es@4.18.1:
@@ -10698,7 +10698,7 @@ packages:
     engines: {node: '>=8'}
 
   shell-quote@1.8.3:
-    resolution: {integrity: sha512-ObmnIF4hXNg1BqhnHmgbDETF8dLPCggZWBjkQfhZpbszZnYur5DUljTcCHii5LC3J5E0yeO/1LIMyH+UvHQgyw==}
+    resolution: {integrity: sha512-tzduk+KcqyTfhAPQlJE6XEWEqqA9b0o39b8oP5TCvcm4wXb16hJaIUh6sfNknKTxx2vid+6h9HsFiANzD3uuPA==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.8.3/b26ffb7d-a46a-468e-88fa-92cca5ea55b4/7e947070-90ed-4a05-988b-19b2efa7e40f/shell-quote-1.8.3.tgz}
     engines: {node: '>= 0.4'}
 
   side-channel-list@1.0.0:
@@ -11146,7 +11146,7 @@ packages:
     engines: {node: '>=6'}
 
   tar@7.5.13:
-    resolution: {integrity: sha512-tOG/7GyXpFevhXVh8jOPJrmtRpOTsYqUIkVdVooZYJS/z8WhfQUX8RJILmeuJNinGAMSu1veBr4asSHFt5/hng==}
+    resolution: {integrity: sha512-d6oA3b+iEjopJnmtHMpFXh1uCZiQSLJJ484GHJWKoyG2jBhU7gnxwxTaDw/aJM2LPTZiTHBmnNRU3KlBtH7i0Q==, tarball: https://patch.socket.dev/patch/npm/tar/7.5.13/93355200-bbfb-4885-8eb0-14480efed4db/821bf393-4b7d-47a9-83da-619dc31e2499/tar-7.5.13.tgz}
     engines: {node: '>=18'}
 
   teex@1.0.1:
@@ -11738,7 +11738,7 @@ packages:
         optional: true
 
   websocket-driver@0.7.4:
-    resolution: {integrity: sha512-b17KeDIQVjvb0ssuSDF2cYXSg2iztliJ4B9WdsuB6J952qCPKmnVq4DyW5motImXHDC1cBT/1UezrJVsKw5zjg==}
+    resolution: {integrity: sha512-Nd8jaHu+CPJpXRCws1DgLegCunM+SYnj/74FKWfOXxoTW1uTu8yw8J3vW/KCUT7T1/bu7BPjAcgwvvhI3bGz4w==, tarball: https://patch.socket.dev/patch/npm/websocket-driver/0.7.4/454f8e82-5828-48dc-98ad-c1ccc6cd01d4/7d0ce30f-0cf4-47d7-b547-e81ec3ea2592/websocket-driver-0.7.4.tgz}
     engines: {node: '>=0.8.0'}
 
   websocket-extensions@0.1.4:
